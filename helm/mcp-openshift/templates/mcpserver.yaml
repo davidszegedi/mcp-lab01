@@ -9,6 +9,8 @@ spec:
   transport: sse
   mcpPort: 8000
   proxyPort: 8080
+  toolConfigRef:
+    name: openshift-tool-filter
   podTemplateSpec:
     spec:
       containers:
