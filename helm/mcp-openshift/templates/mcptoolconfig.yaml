@@ -1,0 +1,16 @@
+---
+apiVersion: toolhive.stacklok.dev/v1alpha1
+kind: MCPToolConfig
+metadata:
+  name: openshift-tool-filter
+  namespace: {{ .Values.namespace }}
+spec:
+  toolsFilter:
+  - events_list
+  - namespaces_list
+  - pods_get
+  - pods_list
+  - pods_list_in_namespace
+  - pods_log
+  - resources_get
+  - resources_list
